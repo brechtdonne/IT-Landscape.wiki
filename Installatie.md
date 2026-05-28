@@ -45,4 +45,4 @@ bashdocker ps
 
 ## Mongo Express — Beheerssoftware
 Mongo Express is een web-based beheertool voor MongoDB, ook gestart via Docker. Navigeer naar http://localhost:8081 en log in met de credentials die je in de docker-compose.yml hebt ingesteld.
-<img width="2560" height="1367" alt="image" src="https://github.com/user-attachments/assets/927fb446-5195-429b-9a23-cd07a3d4e5aa" />
+<img width="1358" height="1057" alt="image" src="https://github.com/user-attachments/assets/26c09797-da82-46eb-8d4f-3cecb6df1db1" />
