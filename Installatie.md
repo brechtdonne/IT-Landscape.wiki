@@ -37,9 +37,11 @@ volumes:
 Start de containers met:
 bashdocker compose up -d
 <img width="812" height="125" alt="image" src="https://github.com/user-attachments/assets/a2817d38-1ebd-42ab-aa81-553f36a92135" />
+
 Controleer of de containers draaien:
 bashdocker ps
 <img width="1375" height="80" alt="image" src="https://github.com/user-attachments/assets/d82ae78d-bcff-4d58-8f43-26b5bb38f7bc" />
+
 
 ## Mongo Express — Beheerssoftware
 Mongo Express is een web-based beheertool voor MongoDB, ook gestart via Docker. Navigeer naar http://localhost:8081 en log in met de credentials die je in de docker-compose.yml hebt ingesteld.
