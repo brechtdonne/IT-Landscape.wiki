@@ -1,8 +1,11 @@
 # Installatie
-## MongoDB starten via Docker Compose
-Maak een bestand aan genaamd docker-compose.yml met de volgende inhoud:
 
-yamlversion: '3.8'
+## MongoDB starten via Docker Compose
+
+Maak een bestand aan genaamd `docker-compose.yml`:
+
+```
+version: '3.8'
 
 services:
   mongodb:
@@ -32,17 +35,24 @@ services:
 
 volumes:
   mongodb_data:
+```
 
+Start de containers:
 
-Start de containers met:
-bashdocker compose up -d
+```
+docker compose up -d
+```
 <img width="812" height="125" alt="image" src="https://github.com/user-attachments/assets/a2817d38-1ebd-42ab-aa81-553f36a92135" />
 
 Controleer of de containers draaien:
-bashdocker ps
+
+```
+docker ps
+```
 <img width="1375" height="80" alt="image" src="https://github.com/user-attachments/assets/d82ae78d-bcff-4d58-8f43-26b5bb38f7bc" />
 
-
 ## Mongo Express — Beheerssoftware
-Mongo Express is een web-based beheertool voor MongoDB, ook gestart via Docker. Navigeer naar http://localhost:8081 en log in met de credentials die je in de docker-compose.yml hebt ingesteld.
+Navigeer naar `http://localhost:8081` en log in met:
+- **Gebruikersnaam:** admin
+- **Wachtwoord:** admin
 <img width="1358" height="1057" alt="image" src="https://github.com/user-attachments/assets/26c09797-da82-46eb-8d4f-3cecb6df1db1" />
