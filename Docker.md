@@ -7,7 +7,7 @@ Docker is een platform waarmee je applicaties kan verpakken in **containers**. E
 - **Consistentie** — werkt overal hetzelfde, op elke machine
 - **Isolatie** — elke applicatie draait in zijn eigen omgeving
 - **Snelheid** — containers starten veel sneller dan virtuele machines
-- **Schaalbaarheid** — makkelijk meerdere instanties opstarten
+- **Schaalbaarheid** — makkelijk meerdere instanties opstarten en tegelijkertijd laten draaien 
 
 ## Historische context
 Docker werd gelanceerd in 2013 en is sindsdien uitgegroeid tot de standaard voor het deployen van applicaties. Het wordt gebruikt door kleine startups tot grote bedrijven zoals Google, Netflix en Amazon.
@@ -23,6 +23,9 @@ Docker Desktop kan je downloaden via [docker.com/products/docker-desktop](https:
 # Versie controleren
 docker --version
 
+# Een container starten
+docker run ubuntu
+
 # Alle draaiende containers tonen
 docker ps
 
@@ -31,9 +34,6 @@ docker ps -a
 
 # Een image downloaden
 docker pull ubuntu
-
-# Een container starten
-docker run ubuntu
 
 # Een container stoppen
 docker stop containernaam
@@ -54,7 +54,7 @@ docker exec -it containernaam bash
 <img width="1216" height="52" alt="preview" src="https://github.com/user-attachments/assets/ea93f8fa-acc3-4e5f-be51-62218d451847" />
 
 ## Dockerfile
-Een Dockerfile is een tekstbestand met instructies om een Docker image te bouwen.
+Een Dockerfile is een tekstbestand met instructies om een Docker inhoud op te bouwen.
 
 ```
 # Basisimage
@@ -68,7 +68,7 @@ EXPOSE 80
 ```
 
 ### Uitleg per regel
-- **FROM** — het basisimage waarop we bouwen
+- **FROM** — de basisinhoud waarop we bouwen
 - **COPY** — kopieert bestanden van je computer naar de container
 - **EXPOSE** — geeft aan op welke poort de applicatie draait
 
