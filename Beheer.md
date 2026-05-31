@@ -3,12 +3,12 @@
 ## Nuttige Docker commando's
 
 ```
-# Containers stoppen
-docker compose stop
-
 # Containers starten
 docker compose start
 
+# Containers stoppen
+docker compose stop
+### 
 # Containers stoppen en verwijderen
 docker compose down
 
@@ -31,10 +31,10 @@ docker cp mongodb:/data/backup ./backup
 ```
 
 ## Schaalbaarheid
-Docker maakt het eenvoudig om meerdere instanties van MongoDB te draaien en zo horizontaal te schalen.
+Docker maakt het eenvoudig om meerdere zaken van MongoDB tegelijkertijd te kunnen laten draaien.
 
 ## Persistente opslag met Docker Volumes
-Volumes worden gedefinieerd onderaan de `docker-compose.yml`:
+Volumes worden opgeslagen onderaan de `docker-compose.yml`:
 
 ```
 volumes:
