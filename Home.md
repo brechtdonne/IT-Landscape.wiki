@@ -9,3 +9,4 @@ Deze wiki documenteert alle opdrachten van het OPO IT-Landscape.
 - [CI/CD](CI-CD)
 - [CMS](CMS)
 - [Docker](Docker)
+- [Odoo](Odoo)
