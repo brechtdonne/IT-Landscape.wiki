@@ -69,5 +69,5 @@ git push
 <img width="1564" height="784" alt="preview)" src="https://github.com/user-attachments/assets/06aeb738-41f4-4ca8-b8bb-ceed9a571157" />
 
 ## Resultaat
-Na het pushen wordt de GitHub Action automatisch gestart en wordt het Docker image gepubliceerd op GitHub Packages.
+Na het pushen wordt de GitHub Action automatisch gestart en wordt de Docker inhoud gepubliceerd op GitHub Packages.
 <img width="1568" height="765" alt="preview (7)" src="https://github.com/user-attachments/assets/a41a5606-6a14-4336-8dc0-05b5db8e6d32" />
