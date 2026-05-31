@@ -7,7 +7,7 @@ Ghost is een open-source CMS (Content Management Systeem) dat speciaal gebouwd i
 - Eenvoudige en cleane interface
 - Snel op te zetten via Docker
 - Professioneel resultaat zonder veel configuratie
-- Ideaal voor portfolio's en CV pagina's
+- Ideaal voor portfolio's en CV's
 
 ## Stap 1 — Ghost starten via Docker
 
