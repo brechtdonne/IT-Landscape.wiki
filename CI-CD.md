@@ -24,6 +24,7 @@ COPY index.html /usr/share/nginx/html/index.html
 ### Stap 3 — GitHub Actions workflow aanmaken
 Maak de map .github/workflows/ aan en maak hierin een bestand docker-publish.yml:
 yaml
+
 name: Docker Image CI
 
 on:
